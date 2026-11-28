@@ -1,46 +1,41 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>J.A.R.V.I.S. Mobile</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: #050B17;
-      color: #E6B95A;
-      font-family: Arial, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-    .orb {
-      width: 150px;
-      height: 150px;
-      margin: 35px auto;
-      border: 3px solid #E6B95A;
-      border-radius: 50%;
-      box-shadow: 0 0 35px #E6B95A66;
-      animation: pulse 3s infinite alternate;
-    }
-    @keyframes pulse {
-      from { transform: scale(0.95); opacity: 0.6; }
-      to { transform: scale(1.05); opacity: 1; }
-    }
-    p { color: #35C9FF; }
-    small { color: #A996EB; }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#050B17">
+<title>J.A.R.V.I.S. Mobile</title>
+<style>
+:root{--navy:#050B17;--gold:#E6B95A;--cyan:#35C9FF;--lilac:#A996EB;--glass:#102944;--ink:#e9f4ff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 43%,#10213b 0%,#050B17 62%,#030712 100%);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;min-height:100dvh;overflow-x:hidden}.stars{position:fixed;inset:0;pointer-events:none;opacity:.65;background-image:radial-gradient(1px 1px at 14% 19%,#92bfff 98%,transparent),radial-gradient(1px 1px at 76% 13%,#fff 98%,transparent),radial-gradient(1px 1px at 84% 49%,#7ccfff 98%,transparent),radial-gradient(1px 1px at 23% 63%,#fff 98%,transparent),radial-gradient(1px 1px at 71% 80%,#fff 98%,transparent),radial-gradient(1px 1px at 36% 33%,#8ab5e8 98%,transparent);background-size:260px 330px}.app{position:relative;max-width:560px;min-height:100dvh;margin:auto;padding:calc(env(safe-area-inset-top) + 14px) 18px calc(env(safe-area-inset-bottom) + 20px);display:flex;flex-direction:column;gap:10px}.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:8px}.metric{font-size:clamp(12px,3vw,15px);color:#cfe3f6}.metric strong{font-size:clamp(19px,6vw,28px);font-weight:400;letter-spacing:.04em;color:#fff}.metric small{display:block;font-size:11px;opacity:.76;margin-top:2px}.metric.right{text-align:right}.avengers{font-family:Georgia,serif;font-size:25px;font-weight:bold;color:var(--gold);border:1px solid #a9823c;border-radius:50%;width:35px;height:35px;display:grid;place-items:center;text-shadow:0 0 12px #dba83d66}.heading{text-align:center;margin-top:18px}.heading h1{color:var(--gold);font-size:clamp(25px,7.5vw,39px);font-weight:500;letter-spacing:.18em;margin:0;text-shadow:0 0 17px #dcae4b35}.heading p{font-size:10px;letter-spacing:.26em;color:#bdd8e9;margin:4px 0 0}.orb-area{height:clamp(245px,43dvh,385px);max-height:385px;position:relative;display:grid;place-items:center;perspective:900px;isolation:isolate}.halo{position:absolute;width:min(88vw,360px);aspect-ratio:1;border-radius:50%;border:1px solid #3bc7ff2c;box-shadow:0 0 50px #248cc91b,inset 0 0 45px #0a9fe015;background:radial-gradient(circle,#1a6ca022 0%,transparent 65%)}.halo:before,.halo:after{content:"";position:absolute;inset:8%;border:1px dashed #4ec5ff42;border-radius:50%;animation:spin 35s linear infinite}.halo:after{inset:18%;animation-direction:reverse;animation-duration:23s}.orb{position:relative;width:min(65vw,260px);height:min(65vw,260px);transform-style:preserve-3d;animation:tilt 9s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px #e6b95a77)}.core{position:absolute;inset:27%;border-radius:50%;background:radial-gradient(circle at 42% 35%,#65d6ff 0%,#105e9b 14%,#061a31 54%,#020712 75%);border:1px solid #60cfff9a;box-shadow:inset 0 0 25px #29c6ff66,0 0 35px #168fdf4d}.core:after{content:"";position:absolute;inset:42%;border-radius:50%;background:#d5faff;box-shadow:0 0 18px 7px #31bdff}.ring{position:absolute;inset:10%;border:4px solid transparent;border-top-color:#f5cf7b;border-bottom-color:#d99b36;border-left-color:#edbd60;border-right-color:#b57d2d;border-radius:50%;box-shadow:0 0 12px #d89a4a88,inset 0 0 10px #e6b95a50;transform-style:preserve-3d}.r1{transform:rotateX(65deg) rotateZ(22deg);animation:orbit1 9s linear infinite}.r2{transform:rotateY(70deg) rotateZ(30deg);animation:orbit2 11s linear infinite}.r3{inset:17%;transform:rotateX(30deg) rotateY(65deg);animation:orbit3 8s linear infinite}.r4{inset:4%;border-width:2px;opacity:.7;transform:rotateX(78deg);animation:orbit4 14s linear infinite}.platform{position:absolute;bottom:8px;width:75%;height:37px;border-radius:50%;border:1px solid #54cfff66;box-shadow:0 0 25px #159fd93b,inset 0 0 18px #d7a74644;transform:rotateX(67deg)}.platform:after{content:"";position:absolute;inset:22%;border:2px solid #e6b95a99;border-radius:50%}.status{text-align:center;margin-top:-2px;min-height:63px}.wave{display:flex;align-items:center;justify-content:center;gap:3px;height:23px}.wave span{height:5px;width:2px;background:var(--gold);border-radius:3px;box-shadow:0 0 6px #d9a83c;animation:wave 1.15s ease-in-out infinite;animation-delay:calc(var(--i)*.09s)}.status p{margin:5px 0 0;font-size:13px;color:#c6e5f5}.response{background:linear-gradient(130deg,#102944a8,#081627b0);border:1px solid #35c9ff35;border-radius:13px;padding:12px 14px;font-size:13px;line-height:1.45;min-height:50px;max-height:105px;overflow-y:auto}.response b{color:var(--gold);font-size:11px;letter-spacing:.1em}.response p{margin:5px 0 0}.spacer{flex:1;min-height:4px}.controls{display:grid;grid-template-columns:48px 1fr 48px;align-items:center;gap:10px}.iconbtn,.mic{background:#0c2034;border:1px solid #e6b95a88;color:var(--gold);border-radius:50%;height:46px;width:46px;font-size:21px;display:grid;place-items:center;cursor:pointer}.mic{height:68px;width:68px;justify-self:center;font-size:28px;border:2px solid var(--gold);box-shadow:0 0 22px #e6b95a4a,inset 0 0 14px #e6b95a21}.mic.listening{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 25px #35c9ff9c;animation:pulse 1s infinite}.entry{display:flex;gap:8px;margin-top:9px}.entry input{flex:1;min-width:0;background:#0b2035b9;border:1px solid #35c9ff55;border-radius:12px;color:white;padding:12px;font-size:14px}.entry button,.menu button{border:1px solid #e6b95a88;background:#182a3b;color:var(--gold);border-radius:10px;padding:9px 13px;cursor:pointer}.footer{text-align:center;color:var(--lilac);font-size:10px;letter-spacing:.1em;margin-top:3px}.menu{display:none;position:absolute;bottom:150px;left:18px;right:18px;background:#081b2ff5;border:1px solid #e6b95a77;border-radius:14px;padding:14px;z-index:10;box-shadow:0 15px 40px #0009}.menu.open{display:grid;grid-template-columns:1fr 1fr;gap:9px}.menu button{font-size:12px}.live-dot{display:inline-block;width:6px;height:6px;background:#35c9ff;border-radius:50%;box-shadow:0 0 9px #35c9ff;margin-right:5px}.reduced *{animation:none!important}@keyframes spin{to{transform:rotate(360deg)}}@keyframes tilt{to{transform:rotateY(17deg) rotateX(-12deg)}}@keyframes orbit1{to{transform:rotateX(65deg) rotateZ(382deg)}}@keyframes orbit2{to{transform:rotateY(430deg) rotateZ(30deg)}}@keyframes orbit3{to{transform:rotateX(390deg) rotateY(65deg)}}@keyframes orbit4{to{transform:rotateX(78deg) rotateZ(360deg)}}@keyframes wave{50%{height:17px}}@keyframes pulse{50%{transform:scale(1.06)}}@media(max-height:710px){.heading{margin-top:4px}.orb-area{height:235px}.app{gap:5px}.response{max-height:70px}.mic{width:54px;height:54px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
-<body>
-  <main>
-    <h1>J.A.R.V.I.S.</h1>
-    <div class="orb"></div>
-    <p>Sistemas móveis inicializados.</p>
-    <p>Bem-vinda, senhorita Stark.</p>
-    <small>designed by L. Stark</small>
-  </main>
-</body>
-</html>
+<body><div class="stars"></div><main class="app">
+<header class="top"><div class="metric"><strong id="clock">--:--</strong><small id="date">Carregando data...</small></div><div class="avengers" aria-label="Símbolo estilizado dos Vingadores">A</div><div class="metric right"><span class="live-dot"></span><span id="connectivity">Online</span><small id="weather">Clima: consultar</small></div></header>
+<div class="heading"><h1>J.A.R.V.I.S.</h1><p>ASSISTENTE PESSOAL STARK</p></div>
+<section class="orb-area" aria-label="Esfera holográfica animada"><div class="halo"></div><div class="orb"><div class="core"></div><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="ring r4"></div></div><div class="platform"></div></section>
+<div class="status"><div class="wave" aria-hidden="true" id="wave"></div><p id="status">Sistemas móveis inicializados, senhorita Stark.</p></div>
+<section class="response" aria-live="polite"><b>J.A.R.V.I.S. // COMUNICAÇÃO</b><p id="answer">À disposição. Toque no microfone ou digite uma mensagem.</p></section><div class="spacer"></div>
+<div class="controls"><button class="iconbtn" id="modules" aria-label="Abrir módulos">▦</button><button class="mic" id="mic" aria-label="Ativar microfone">🎙</button><button class="iconbtn" id="settings" aria-label="Configurações">⚙</button></div>
+<form class="entry" id="form"><input id="message" aria-label="Mensagem" placeholder="Pergunte ao J.A.R.V.I.S...." autocomplete="off"><button type="submit">Enviar</button></form><div class="footer">DESIGNED BY L. STARK · MOBILE PROTOTYPE</div>
+<nav class="menu" id="menu" aria-label="Módulos"><button data-command="Abrir Stark Academy">🎓 Stark Academy</button><button data-command="Abrir Hologram Lab">🧬 Hologram Lab</button><button data-command="Abrir Creative Studio">✦ Creative Studio</button><button data-command="Abrir agenda">▤ Agenda</button></nav>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const wave=$('wave');for(let i=0;i<23;i++){const bar=document.createElement('span');bar.style.setProperty('--i',i);wave.appendChild(bar)}
+function updateTime(){const now=new Date();$('clock').textContent=new Intl.DateTimeFormat('pt-BR',{hour:'2-digit',minute:'2-digit'}).format(now);$('date').textContent=new Intl.DateTimeFormat('pt-BR',{weekday:'short',day:'numeric',month:'short'}).format(now)}updateTime();setInterval(updateTime,15000);
+function updateConnection(){$('connectivity').textContent=navigator.onLine?'Online':'Offline'}window.addEventListener('online',updateConnection);window.addEventListener('offline',updateConnection);updateConnection();
+const Synth=window.speechSynthesis;let speechEnabled=true;
+function speak(text){if(!speechEnabled||!Synth)return;Synth.cancel();const utter=new SpeechSynthesisUtterance(text);utter.lang='pt-BR';utter.rate=.96;utter.pitch=.85;const voices=Synth.getVoices();const brazil=voices.filter(v=>v.lang.toLowerCase().startsWith('pt-br'));const male=brazil.find(v=>/antonio|daniel|felipe|male|masculin/i.test(v.name));utter.voice=male||brazil[0]||null;Synth.speak(utter)}
+function respond(text,spoken=true){$('answer').textContent=text;$('status').textContent='Sistemas operacionais.';if(spoken)speak(text)}
+function processCommand(raw){const q=raw.trim();if(!q)return;const s=q.toLocaleLowerCase('pt-BR');if(/que horas|hora atual|horário/.test(s)){respond('Agora são '+$('clock').textContent+'.');return}if(/que dia|data de hoje|dia de hoje/.test(s)){respond('Hoje é '+new Intl.DateTimeFormat('pt-BR',{dateStyle:'full'}).format(new Date())+'.');return}if(/abrir o menu|abrir menu|módulos/.test(s)){$('menu').classList.add('open');respond('Menu de módulos aberto.');return}if(/fechar menu/.test(s)){$('menu').classList.remove('open');respond('Menu fechado.');return}if(/bom dia|boa tarde|boa noite|olá|oi jarvis/.test(s)){respond('À sua disposição, senhorita Stark.');return}if(/clima|temperatura|previsão/.test(s)){respond('Para mostrar a previsão real, precisaremos conectar um serviço de meteorologia. Não vou inventar dados.');return}if(/stark academy|hologram lab|creative studio|agenda/.test(s)){respond('Módulo identificado. A interface está pronta para receber essa funcionalidade na próxima etapa.');return}respond('Entendi: '+q+'. A interface e a voz estão funcionando. Para responder perguntas abertas com inteligência artificial, precisamos conectar um servidor seguro à sua integração Groq.');}
+$('form').addEventListener('submit',e=>{e.preventDefault();const v=$('message').value;$('message').value='';processCommand(v)});
+$('modules').onclick=()=>$('menu').classList.toggle('open');
+$('settings').onclick=()=>{speechEnabled=!speechEnabled;respond('Resposta por voz '+(speechEnabled?'ativada.':'desativada.'),speechEnabled)};
+document.querySelectorAll('[data-command]').forEach(btn=>btn.onclick=()=>{$('menu').classList.remove('open');processCommand(btn.dataset.command)});
+const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;let recognition=null;let listening=false;
+if(Recognition){recognition=new Recognition();recognition.lang='pt-BR';recognition.continuous=false;recognition.interimResults=false;recognition.onstart=()=>{listening=true;$('mic').classList.add('listening');$('status').textContent='Escutando, senhorita Stark...'};recognition.onend=()=>{listening=false;$('mic').classList.remove('listening');if($('status').textContent.startsWith('Escutando'))$('status').textContent='Microfone em espera.'};recognition.onerror=e=>{respond('Não consegui usar o microfone ('+e.error+'). Verifique a permissão do navegador.',false)};recognition.onresult=e=>{const phrase=e.results[0][0].transcript;$('message').value=phrase;processCommand(phrase);$('message').value=''}}
+$('mic').onclick=()=>{if(!recognition){respond('O reconhecimento de voz não está disponível neste navegador. Você pode digitar sua mensagem ou testar no Chrome para Android.',false);return}try{if(listening)recognition.stop();else{Synth?.cancel();recognition.start()}}catch(e){respond('Não foi possível iniciar o microfone. Tente novamente.',false)}};
+// Clima real opcional: pede autorização, não coleta localização sem interação.
+$('weather').onclick=()=>{if(!navigator.geolocation){respond('Localização não disponível neste navegador.',false);return}respond('Solicitando permissão de localização para consultar o clima...',false);navigator.geolocation.getCurrentPosition(async pos=>{try{const {latitude,longitude}=pos.coords;const url=`https://api.open-meteo.com/v1/forecast?latitude=${encodeURIComponent(latitude)}&longitude=${encodeURIComponent(longitude)}&current=temperature_2m&timezone=auto`;const r=await fetch(url);if(!r.ok)throw Error('indisponível');const data=await r.json();const temp=data.current?.temperature_2m;if(typeof temp!=='number')throw Error('sem temperatura');$('weather').textContent=Math.round(temp)+'°C · local';respond('A temperatura aproximada na sua região é de '+Math.round(temp)+' graus Celsius.')}catch{respond('Não consegui consultar a temperatura neste momento.',false)}},()=>respond('Sem acesso à localização. O clima continuará oculto.',false),{timeout:10000,maximumAge:300000})};
+$('weather').style.cursor='pointer';$('weather').title='Toque para consultar temperatura com sua permissão';
+</script></body></html>
+
